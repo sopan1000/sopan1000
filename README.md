@@ -11,10 +11,10 @@ DevOps Engineer at Tata Consultancy Services and B.Tech graduate in Electronics 
 | Project | What it does | Built with |
 |---|---|---|
 | [AutoOps](https://github.com/sopan1000/Autov1ops) | Multi-agent on-call engineer: finds the root cause of an incident and proposes a safe fix for human approval. Team lead, Google Cloud AI Builder Cup 2026. [Live demo](https://autoops-agent-689241544706.asia-south1.run.app/ui) | Gemini, Google ADK, FastAPI, Cloud Run, Firestore |
+| [Runbook RAG](https://github.com/sopan1000/runbook-rag) | Answers questions about incident runbooks with cited sources, with a retrieval evaluation and tests | Python, BM25, TF-IDF, Gemini |
 | [Drowsiness Detection](https://github.com/sopan1000/Ai-drowsiness-detection-system) | Detects driver fatigue from a webcam and sends a Telegram alert with an approximate location | Python, OpenCV, dlib |
 | [Midas Core](https://github.com/sopan1000/forage-midas) | J.P. Morgan virtual experience (Forage): Kafka consumption, H2 database, REST controller | Java, Spring Boot, Kafka |
 
-**Also:** DevRescue AI, an autonomous debugging agent (Build with Gemini XPRIZE), and an LLM query router that picks the cheapest capable model (in progress).
 
 ## Experience
 
